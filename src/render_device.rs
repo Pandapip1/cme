@@ -40,7 +40,7 @@ impl RenderDevice {
         instance
             .enumerate_physical_devices()
             .map_err(RenderDevicePhysDevError::FailedToEnumeratePhysDevs)?
-            .find(|p| get_phys_dev_node_id(p) == self.render_node_id)
+            .find(|p| get_phys_dev_node_id(p) == Some(self.render_node_id))
             .ok_or(RenderDevicePhysDevError::FailedToFindPhysDev)
     }
     pub fn drm_node_id(&self) -> u64 {
