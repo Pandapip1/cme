@@ -1,5 +1,6 @@
 {
   lib,
+  libxcb,
   mesa,
   rustPlatform,
   stdenv,
@@ -20,6 +21,8 @@ rustPlatform.buildRustPackage {
       "vulkano-0.35.1" = "sha256-ElXCDpy41Qe3m0zIDxUKN8KfW3MCdr3qTI9HgfMaxHw=";
     };
   };
+
+  buildInputs = [ libxcb ];
 
   doCheck = true;
   checkPhase = ''
