@@ -17,7 +17,7 @@ rustPlatform.buildRustPackage {
   cargoLock = {
     lockFile = "${src}/Cargo.lock";
     outputHashes = {
-      "vulkano-0.35.1" = lib.fakeHash;
+      "vulkano-0.35.1" = "sha256-ElXCDpy41Qe3m0zIDxUKN8KfW3MCdr3qTI9HgfMaxHw=";
     };
   };
 
