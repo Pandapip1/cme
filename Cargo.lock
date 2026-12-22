@@ -848,7 +848,7 @@ dependencies = [
 
 [[package]]
 name = "stardust-xr-cme"
-version = "0.53.0-rc.1"
+version = "0.53.0"
 dependencies = [
  "drm-fourcc",
  "rustix",

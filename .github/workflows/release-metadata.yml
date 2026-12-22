@@ -1,0 +1,23 @@
+name: Release metadata
+
+on:
+  push:
+    tags:
+      - "*"
+
+jobs:
+  version:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Rust
+        uses: actions-rs/toolchain@v1
+        with:
+          toolchain: stable
+          override: true
+
+      - name: Verify release metadata
+        run: python3 tests/release_manifest_version.py "${GITHUB_REF_NAME}"
